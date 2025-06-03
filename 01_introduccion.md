@@ -1,5 +1,3 @@
-# 01 - Introducción
-
 ## Contexto del Proyecto
 
 La creciente demanda de procesamiento masivo de datos, especialmente en tareas multimedia, ha motivado el desarrollo de sistemas distribuidos que aprovechan múltiples equipos conectados en red para ejecutar tareas de alto rendimiento. En este contexto, surge este proyecto como parte de la evaluación final del curso TC3003, con el objetivo de implementar un sistema distribuido que procese grandes volúmenes de imágenes de forma paralela.
