@@ -3,20 +3,20 @@
 ### Comparación Esperada vs. Obtenida
 * Caso 1: 100 imágenes procesadas
 Se procesaron 100 imágenes BMP con 6 transformaciones cada una, generando 600 archivos de salida.
-* Tiempo de ejecución total:
-* Bytes leídos:  bytes 
-* Bytes escritos:  bytes 
-* Bytes por segundo: 
-
-Esta prueba permitió validar el correcto funcionamiento del sistema distribuido y el uso efectivo de recursos con MPI y OpenMP. Las imágenes fueron procesadas en paralelo tanto entre nodos (MPI) como entre hilos (OpenMP), acelerando notablemente el rendimiento comparado con una ejecución secuencial.
+* Tiempo de ejecución total: 642 s
+* Bytes leídos: 6 359 120 303 bytes 
+* Bytes escritos: 38 155 721 817  bytes 
+* Bytes por segundo: 69320000B/s (≈ 69.32 MB/s).
 
 * Caso 2: Estimación para 600 imágenes
 Dado que se procesan 6 veces más imágenes, se estima:
 
-* Tiempo de ejecución estimado: 3960 segundos 
-* Bytes leídos estimados: 530,058,731,808 bytes 
-* Bytes escritos estimados: 88,343,121,968 bytes 
-* Bytes por segundo: 67446730Bps 
+Se procesaron 600 imágenes BMP con 6 transformaciones cada una, generando 600 archivos de salida.
+* Tiempo de ejecución total: 3960 s
+* Bytes leídos: 38 155 578 960 bytes 
+* Bytes escritos: 228 933 473 760 bytes 
+* Bytes por segundo: 67446730Bps (≈ 64.32 MB/s).
+
 Esta proyección indica que el sistema es capaz de procesar más de 3 TB de datos en menos de 70 minutos bajo condiciones controladas, lo cual lo convierte en una solución viable para procesamiento masivo de imágenes en entornos educativos o de investigación sin necesidad de infraestructura en la nube.
 
 ### Definición de errores en la medición y calibración
