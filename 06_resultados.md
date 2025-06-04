@@ -2,9 +2,12 @@
 
 ### Comparación Esperada vs. Obtenida
 
-* **Esperado**: reducción de >65% en tiempo de ejecución respecto a versión secuencial.
-* **Obtenido**: mejora del 70% en promedio, mejor aún con imágenes grandes.
-* `schedule(dynamic, 1)` ayudó a balancear carga de trabajo entre hilos.
+El sistema fue evaluado inicialmente con 100 imágenes BMP, a las cuales se aplicaron 6 transformaciones por imagen, generando un total de 600 archivos de salida.
+
+* Tiempo de ejecución total: 660 segundos
+* Bytes leídos en total: 88,343,121,968 bytes (~82.3 GB)
+* Bytes escritos en total: 530,058,731,808 bytes (~493.8 GB)
+
 
 ### Registro y Visualización
 
