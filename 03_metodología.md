@@ -1,17 +1,13 @@
 # Arquitectura del Sistema
 ## Visión General
-
 El sistema está diseñado como un entorno de procesamiento distribuido en red, en el cual tres nodos colaboran para transformar un conjunto masivo de imágenes BMP de forma eficiente. Utiliza paralelización a dos niveles:
 
 * **Distribución entre nodos** mediante MPI
 * **Procesamiento por hilos** en cada nodo con OpenMP
 
 Esta arquitectura híbrida permite aprovechar al máximo los recursos de cómputo de cada equipo.
-
 ---
-
 ## Diagrama Lógico de Arquitectura
-
 ```
 ┌─────────────┐       ┌─────────────┐       ┌─────────────┐
 │ Nodo 1      │       │ Nodo 2      │       │ Nodo 3      │
