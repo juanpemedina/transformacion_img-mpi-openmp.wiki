@@ -18,7 +18,11 @@ Este proyecto busca validar que una solución local bien diseñada puede ser efi
 * VirtualBox: Utilizado para desplegar las máquinas virtuales que actúan como nodos esclavos (PC2 y PC3), en computadoras sin sistema operativo Linux.
 
 # Alcance del Proyecto
-* Procesamiento de 600 imágenes BMP con 6 transformaciones distintas.
+* Procesamiento distribuido de 600 imágenes BMP con 6 transformaciones
+  * Escala de grises
+  * Espejo horizontal (con y sin gris)
+  * Espejo vertical (con y sin gris)
+  * Desenfoque con kernel de tamaño 55
 * Almacenamiento de métricas detalladas (bytes procesados por imagen).
 * Una GUI funcional.
 * Comparativa de rendimiento y costo entre el sistema distribuido local y un equivalente en AWS.
@@ -27,5 +31,4 @@ Este proyecto busca validar que una solución local bien diseñada puede ser efi
 * Reducción significativa del tiempo total de procesamiento en comparación con ejecución secuencial.
 * Visualización clara de los resultados por imagen y por nodo.
 * Validación de que un clúster local puede superar en costo-beneficio a opciones comerciales bajo ciertas condiciones (AWS).
-
 ---
