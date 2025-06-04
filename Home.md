@@ -17,7 +17,7 @@ Bienvenido a la wiki técnica del proyecto. Aquí encontrarás toda la documenta
 
 Demostrar la capacidad de un sistema distribuido local para realizar tareas computacionalmente intensivas, como el procesamiento de imágenes, de forma eficiente, escalable y económica. Este sistema se compara con soluciones comerciales como AWS para evaluar su viabilidad.
 
-## 🛠️ Tecnologías Utilizadas
+## Tecnologías Utilizadas
 
 * C (con MPI y OpenMP)
 * Python (PyQt5 para GUI)
