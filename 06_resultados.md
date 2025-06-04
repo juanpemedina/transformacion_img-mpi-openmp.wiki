@@ -1,4 +1,4 @@
-## 3. 📊 Resultados
+## 3.  Resultados
 
 ### Comparación Esperada vs. Obtenida
 * Caso 1: 100 imágenes procesadas
