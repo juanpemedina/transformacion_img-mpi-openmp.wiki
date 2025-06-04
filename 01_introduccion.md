@@ -1,7 +1,7 @@
 ## Contexto del Proyecto
 La demanda de procesamientos masivo de datos, ha motivado el desarrollo de sistemas distribuidos que aprovechan múltiples equipos conectados mediante una red para ejecutar tareas de alto rendimiento. Debido a esto, surge este proyecto como parte de la evaluación final del curso Implementación de redes de área amplia y servicios distribuidos (TC3003) del Tecnológico de Monterrey, con el objetivo de implementar un sistema distribuido que procese grandes volúmenes de imágenes de forma paralela.
 
-## Objetivo General+
+## Objetivo General
 Demostrar el poder de procesamiento de una red de tres equipos mediante la implementación de un clúster distribuido que realice transformaciones sobre 600 imágenes BMP de gran tamaño utilizando técnicas de paralelización con MPI y OpenMP.
 
 ## Propósito
