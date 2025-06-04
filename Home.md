@@ -2,17 +2,6 @@
 
 Bienvenido a la wiki técnica del proyecto. Aquí encontrarás toda la documentación estructurada del sistema distribuido diseñado para procesar 600 imágenes BMP de alta resolución utilizando técnicas de paralelización híbrida con MPI y OpenMP.
 
-## Índice de Secciones
-
-1. [01 - Descripción](https://github.com/juanpemedina/transformacion_img-mpi-openmp/wiki/01_descripción)
-2. [02 - Requisitos del Sistema](https://github.com/juanpemedina/transformacion_img-mpi-openmp/wiki/02_requisitos)
-3. [03 - Metodología](https://github.com/juanpemedina/transformacion_img-mpi-openmp/wiki/03_metodología)
-4. [04 - Procesamiento de Imágenes](https://github.com/juanpemedina/transformacion_img-mpi-openmp/wiki/04_procesamiento)
-5. [05 - Interfaz Gráfica (GUI)](https://github.com/juanpemedina/transformacion_img-mpi-openmp/wiki/05_gui)
-6. [06 - Métricas y Resultados](https://github.com/juanpemedina/transformacion_img-mpi-openmp/wiki/06_resultados)
-7. [07 - Conclusiones y Propuestas de Mejora](https://github.com/juanpemedina/transformacion_img-mpi-openmp/wiki/07_conclusiones)
-8. [08 - Anexos](https://github.com/juanpemedina/transformacion_img-mpi-openmp/wiki/08_anexos)
-
 ## Propósito del Proyecto
 
 Demostrar la capacidad de un sistema distribuido local para realizar tareas computacionalmente intensivas, como el procesamiento de imágenes, de forma eficiente, escalable y económica. Este sistema se compara con soluciones comerciales como AWS para evaluar su viabilidad.
