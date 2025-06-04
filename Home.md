@@ -9,7 +9,7 @@ Bienvenido a la wiki técnica del proyecto. Aquí encontrarás toda la documenta
 3. [03 - Metodología](https://github.com/juanpemedina/transformacion_img-mpi-openmp/wiki/03_metodología)
 4. [04 - Procesamiento de Imágenes](https://github.com/juanpemedina/transformacion_img-mpi-openmp/wiki/04_procesamiento)
 5. [05 - Interfaz Gráfica (GUI)](https://github.com/juanpemedina/transformacion_img-mpi-openmp/wiki/05_gui)
-6. [06 - Métricas y Resultados](https://github.com/juanpemedina/transformacion_img-mpi-openmp/wiki/Resultados)
+6. [06 - Métricas y Resultados](https://github.com/juanpemedina/transformacion_img-mpi-openmp/wiki/06_resultados)
 7. [07 - Conclusiones y Propuestas de Mejora](https://github.com/juanpemedina/transformacion_img-mpi-openmp/wiki/07_conclusiones)
 8. [08 - Anexos](https://github.com/juanpemedina/transformacion_img-mpi-openmp/wiki/08_anexos)
 
