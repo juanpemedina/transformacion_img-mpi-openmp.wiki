@@ -1,24 +1,22 @@
 # 07 - Conclusiones
 
-## Conclusiones Generales
-Este proyecto demostró que es posible implementar un sistema distribuido eficiente para el procesamiento masivo de imágenes utilizando una red local de tres equipos heterogéneos. A través del uso conjunto de MPI y OpenMP, se logró una paralelización efectiva a nivel de nodo y de hilo, lo que redujo considerablemente el tiempo de procesamiento total.
+## Elementos importantes para la obtención de los resultados
 
-### Puntos Destacados:
-* La arquitectura híbrida permitió aprovechar todos los recursos disponibles en cada equipo.
-* La estructura modular del código facilitó su extensión, mantenimiento y depuración.
-* Las métricas recopiladas confirmaron un procesamiento superior al millón de bytes por segundo por nodo.
-* La interfaz gráfica (GUI) simplificó la interacción con el sistema, haciéndolo accesible para usuarios no técnicos.
-* El análisis comparativo con AWS mostró que el sistema local, en este escenario específico, es más económico a largo plazo.
+Los resultados obtenidos demuestran que la implementación de un sistema distribuido con paralelización híbrida (MPI + OpenMP) es altamente efectiva para procesar grandes volúmenes de datos. Los elementos más relevantes que contribuyeron al éxito del sistema son:
+* Distribución dinámica del trabajo con MPI, que balanceó la carga entre nodos y evitó la ociosidad de recursos.
+* Paralelismo interno con OpenMP, que permitió ejecutar múltiples transformaciones simultáneamente dentro de cada nodo.
+* Estructura modular y optimizada del código, que facilitó la lectura, transformación y guardado eficiente de imágenes en memoria.
+* Uso de NFS para compartir datos entre nodos, reduciendo la redundancia y asegurando acceso uniforme a los archivos.
+* Medición precisa de rendimiento mediante metrics_rank.txt y MPI_Wtime().
+Estos factores combinados lograron que el sistema procesara más de 88 GB de entrada y generara casi 500 GB de salida en 660 segundos (para 100 imágenes), proyectando más de 3 TB de datos procesados en 3960 segundos para 600 imágenes.
 
----
 
-## Aprendizajes Clave
-* La correcta sincronización y balanceo de carga entre procesos es fundamental en sistemas distribuidos.
-* El uso de `#pragma omp parallel for` con estrategias como `schedule(dynamic)` puede marcar una diferencia significativa en la eficiencia del procesamiento local.
-* La medición precisa del rendimiento (tiempo, bytes, uso de recursos) permite tomar decisiones fundamentadas sobre escalabilidad y costo-beneficio.
+### Qué se puede modificar o mejorar según los datos del experimento:
+A partir del comportamiento observado en los resultados y el entorno de ejecución, se identifican oportunidades de mejora que podrían incrementar aún más el rendimiento y eficiencia del sistema:
 
----
-
-## Impacto y Aplicabilidad
-
-El enfoque desarrollado no sólo es aplicable al procesamiento de imágenes, sino que puede extenderse a otras áreas de cómputo intensivo como simulaciones científicas, minería de datos, entrenamiento de modelos IA distribuidos y procesamiento de video en tiempo real.
+* Ajuste de la estrategia de programación en OpenMP: probar schedule(guided) o schedule(auto) para distribuciones de carga más heterogéneas.
+* Uso de compresión de salida o reducción del número de transformaciones, si se prioriza almacenamiento por encima de procesamiento completo.
+* Incorporar una política de tolerancia a fallos: permitir que nodos se recuperen de caídas parciales sin abortar todo el procesamiento.
+* Automatizar la gestión de NFS y SSH para evitar fallos en el montaje o comunicación durante el despliegue.
+* Monitoreo en tiempo real mediante la GUI para detectar cuellos de botella y redistribuir trabajo si es necesario.
+* Escalar a más nodos físicos o virtuales, lo que permitiría reducir el tiempo total de procesamiento incluso para cargas mayores a 600 imágenes.
