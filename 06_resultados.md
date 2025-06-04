@@ -3,9 +3,9 @@
 ### Comparación Esperada vs. Obtenida
 * Caso 1: 100 imágenes procesadas
 Se procesaron 100 imágenes BMP con 6 transformaciones cada una, generando 600 archivos de salida.
-* Tiempo de ejecución total: 660 segundos
-* Bytes leídos: 88,343,121,968 bytes 
-* Bytes escritos: 530,058,731,808 bytes 
+* Tiempo de ejecución total:
+* Bytes leídos:  bytes 
+* Bytes escritos:  bytes 
 * Bytes por segundo: 
 
 Esta prueba permitió validar el correcto funcionamiento del sistema distribuido y el uso efectivo de recursos con MPI y OpenMP. Las imágenes fueron procesadas en paralelo tanto entre nodos (MPI) como entre hilos (OpenMP), acelerando notablemente el rendimiento comparado con una ejecución secuencial.
