@@ -4,7 +4,7 @@ Bienvenido a la wiki técnica del proyecto. Aquí encontrarás toda la documenta
 
 ## 📚 Índice de Secciones
 
-1. [[01 - Introducción](https://github.com/juanpemedina/transformacion_img-mpi-openmp/wiki/01_introduccion)](https://github.com/juanpemedina/transformacion_img-mpi-openmp/wiki/01_introduccion)
+1. [01 - Introducción](https://github.com/juanpemedina/transformacion_img-mpi-openmp/wiki/01_introduccion)
 2. [[02 - Requisitos del Sistema](https://github.com/juanpemedina/transformacion_img-mpi-openmp/wiki/02_requisitos)](https://github.com/juanpemedina/transformacion_img-mpi-openmp/wiki/02_requisitos)
 3. [[03 - Arquitectura del Sistema](https://github.com/juanpemedina/transformacion_img-mpi-openmp/wiki/03_arquitectura)](https://github.com/juanpemedina/transformacion_img-mpi-openmp/wiki/03_arquitectura)
 4. [[04 - Procesamiento de Imágenes](https://github.com/juanpemedina/transformacion_img-mpi-openmp/wiki/04_procesamiento)](https://github.com/juanpemedina/transformacion_img-mpi-openmp/wiki/04_procesamiento)
