@@ -5,13 +5,13 @@ Bienvenido a la wiki técnica del proyecto. Aquí encontrarás toda la documenta
 ## 📚 Índice de Secciones
 
 1. [01 - Introducción](https://github.com/juanpemedina/transformacion_img-mpi-openmp/wiki/01_introduccion)
-2. [[02 - Requisitos del Sistema](https://github.com/juanpemedina/transformacion_img-mpi-openmp/wiki/02_requisitos)](https://github.com/juanpemedina/transformacion_img-mpi-openmp/wiki/02_requisitos)
-3. [[03 - Arquitectura del Sistema](https://github.com/juanpemedina/transformacion_img-mpi-openmp/wiki/03_arquitectura)](https://github.com/juanpemedina/transformacion_img-mpi-openmp/wiki/03_arquitectura)
-4. [[04 - Procesamiento de Imágenes](https://github.com/juanpemedina/transformacion_img-mpi-openmp/wiki/04_procesamiento)](https://github.com/juanpemedina/transformacion_img-mpi-openmp/wiki/04_procesamiento)
-5. [[05 - Interfaz Gráfica (GUI)](https://github.com/juanpemedina/transformacion_img-mpi-openmp/wiki/05_gui)](https://github.com/juanpemedina/transformacion_img-mpi-openmp/wiki/05_gui)
-6. [[06 - Métricas y Resultados](https://github.com/juanpemedina/transformacion_img-mpi-openmp/wiki/06_metricas)](https://github.com/juanpemedina/transformacion_img-mpi-openmp/wiki/06_metricas)
-7. [[07 - Conclusiones y Propuestas de Mejora](https://github.com/juanpemedina/transformacion_img-mpi-openmp/wiki/07_conclusiones)](https://github.com/juanpemedina/transformacion_img-mpi-openmp/wiki/07_conclusiones)
-8. [[08 - Anexos](https://github.com/juanpemedina/transformacion_img-mpi-openmp/wiki/08_anexos)](https://github.com/juanpemedina/transformacion_img-mpi-openmp/wiki/08_anexos)
+2. [02 - Requisitos del Sistema](https://github.com/juanpemedina/transformacion_img-mpi-openmp/wiki/02_requisitos)
+3. [03 - Arquitectura del Sistema](https://github.com/juanpemedina/transformacion_img-mpi-openmp/wiki/03_arquitectura)
+4. [04 - Procesamiento de Imágenes](https://github.com/juanpemedina/transformacion_img-mpi-openmp/wiki/04_procesamiento)]
+5. [05 - Interfaz Gráfica (GUI)](https://github.com/juanpemedina/transformacion_img-mpi-openmp/wiki/05_gui)
+6. [06 - Métricas y Resultados](https://github.com/juanpemedina/transformacion_img-mpi-openmp/wiki/06_metricas)
+7. [07 - Conclusiones y Propuestas de Mejora](https://github.com/juanpemedina/transformacion_img-mpi-openmp/wiki/07_conclusiones)
+8. [08 - Anexos](https://github.com/juanpemedina/transformacion_img-mpi-openmp/wiki/08_anexos)
 
 ## 🎯 Propósito del Proyecto
 
