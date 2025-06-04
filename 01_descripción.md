@@ -7,7 +7,7 @@ Implementar un sistema distribuido con 3 computadoras conectadas en red que apli
 ## Propósito
 Este proyecto busca validar que una solución local bien diseñada puede ser eficiente, económica y escalable para aplicaciones específicas, como procesamiento de imágenes, visualización científica, o análisis de datos en instituciones educativas. En comparación a la infraestructura en la nube de AWS.
 
-## Tecnologías Empleadas
+## Tecnologías/Herramientas Empleadas
 * **Lenguaje C**: Por su eficiencia en procesamiento de bajo nivel y control de memoria.
 * **MPI (Message Passing Interface)**: Para distribuir las imágenes entre los nodos de la red.
 * **OpenMP**: Para paralelizar las transformaciones de imagen dentro de cada nodo.
