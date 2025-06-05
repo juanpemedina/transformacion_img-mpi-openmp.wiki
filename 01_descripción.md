@@ -11,7 +11,6 @@ Este proyecto busca validar que una solución local bien diseñada puede ser efi
 * **Lenguaje C**: Por su eficiencia en procesamiento de bajo nivel y control de memoria.
 * **MPI (Message Passing Interface)**: Para distribuir las imágenes entre los nodos de la red.
 * **OpenMP**: Para paralelizar las transformaciones de imagen dentro de cada nodo.
-* **Qt Designer + Python (GUI)**: Para ofrecer una interfaz visual amigable que facilite el uso del sistema. ###AGREGAR INFO GUI¨
 * SSH (Secure Shell): Comunicación remota y segura entre los nodos, habilitando ejecución distribuida sin necesidad de contraseñas.
 * NFS (Network File System): Compartición de archivos entre nodos mediante el montaje de un directorio común (/mirror/), evitando replicación de datos y facilitando la escritura de resultados.
 * Linux en 3 nodos conectados por red local.
