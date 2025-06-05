@@ -45,9 +45,3 @@ Esta estructura de paralelismo distribuido + multihilo permite escalar horizonta
 * Todos ejecutan Ubuntu Desktop 24.02.
 * Comunicación vía SSH sin contraseña.
 * Archivos compartidos vía NFS montado como `/mirror/`.
-* Procesamiento lanzado con:
-
-```bash
-mpiexec -f machinefile -n 3 ./procesador
-```
----
