@@ -4,9 +4,9 @@
 ### Arquitectura Híbrida:
 El sistema aprovecha una combinación de MPI y OpenMP para lograr paralelismo tanto a nivel de nodos como de hilos.
 
-* **MPI** se encarga del paralelismo a nivel de procesos. El nodo maestro (proceso con rank 0) gestiona una cola de trabajo (imágenes a procesar) y asigna una imagen por vez a los nodos esclavos mediante mensajes MPI_Send y MPI_Recv, usando etiquetas TAG_WORK y TAG_STOP para controlar el flujo. Esta asignación es dinámica, lo cual permite aprovechar mejor los recursos al evitar que nodos rápidos queden ociosos.
+* **MPI** se encarga del paralelismo a nivel de procesos. El nodo maestro (proceso con rank 0) gestiona una cola de trabajo (imágenes a procesar) y asigna una imagen por vez a los nodos esclavos mediante mensajes MPI_Send y MPI_Recv, usando etiquetas TAG_WORK y TAG_STOP para controlar el flujo. Esta asignación es dinámica, lo cual permite aprovechar mejor los recursos.
 
-* **OpenMP** se utiliza dentro de cada proceso MPI para paralelizar las 6 transformaciones aplicadas a cada imagen. Estas transformaciones (grises, espejos, blur) se ejecutan en un bucle for marcado con #pragma omp parallel for schedule(dynamic, 1), lo cual divide las transformaciones entre los hilos disponibles en el nodo. Cada hilo procesa una transformación distinta de manera simultánea, sobre una copia independiente de la imagen cargada en memoria. Al final, cada transformación es guardada con su respectivo nombre.
+* **OpenMP** se utiliza dentro de cada proceso MPI para paralelizar las 6 transformaciones aplicadas a cada imagen. Estas transformaciones se ejecutan en un bucle for marcado con #pragma omp parallel for schedule(dynamic, 1), lo cual divide las transformaciones entre los hilos disponibles en el nodo. Cada hilo procesa una transformación distinta de manera simultánea, sobre una copia independiente de la imagen cargada en memoria. Al final, cada transformación es guardada con su respectivo nombre.
 
 Esta estructura de paralelismo distribuido + multihilo permite escalar horizontalmente más nodos MPI y verticalmente más hilos OpenMP por nodo de forma eficiente.
 
@@ -16,9 +16,16 @@ Esta estructura de paralelismo distribuido + multihilo permite escalar horizonta
 * Métricas escritas con `write_metrics()` de `metrics.h`.
 
 ### Funciones de Procesamiento (`image_utils.h`)
-* Contiene funciones para: `load_image`, `save_image`, `to_grayscale`, `flip_horizontal`, `flip_vertical`, `blur`, `free_image`.
+* Contiene funciones para: `load_image`, `save_image`, `to_grayscale`, `flip_horizontal`, `flip_vertical`, `blur`, `free_image`.  
+  * load_image: Carga una imagen BMP desde disco y la almacena en memoria como una estructura manipulable
+  * save_image Guarda una estructura de imagen en disco con formato BMP, conservando cabecera, alineación de filas y formato de 24 bits.
+  * to_grayscale Convierte la imagen a escala de grises aplicando una media ponderada sobre los canales RGB para cada píxel.
+  * flip_horizontal Refleja horizontalmente la imagen invirtiendo los píxeles de cada fila.
+  * flip_vertical Refleja verticalmente la imagen intercambiando las filas de arriba hacia abajo.
+  * blur Aplica un desenfoque (blur) promedio utilizando una máscara cuadrada del tamaño indicado (kernel_size), suavizando detalles y bordes.
+  * free_image Libera la memoria ocupada por la imagen una vez procesada, evitando fugas de memoria durante ejecución continua.
 * Transformaciones paralelas usando OpenMP.
-* Uso de padding en anchura para alineación eficiente.
+* Incluye uso de padding en anchura para alineación eficiente.
 
 ### Registro de Métricas (`metrics.h`)
 * `write_metrics()` guarda por imagen los bytes leídos/escritos.
