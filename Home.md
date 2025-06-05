@@ -9,8 +9,7 @@ Demostrar la capacidad de un sistema distribuido local para realizar tareas comp
 ## Tecnologías Utilizadas
 
 * C (con MPI y OpenMP)
-* Python (PyQt5 para GUI)
-* Qt Designer
+* Python (GUI)
 * MPICH
 * Ubuntu Server 22.04
 
