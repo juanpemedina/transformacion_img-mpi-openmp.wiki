@@ -1,6 +1,7 @@
 ## 3.  Resultados
 
 ### Comparación Esperada vs. Obtenida
+Se esperaría que fuese parecido la ejecución de 100 imágenes 6 veces sea igual a la de 600 imágenes.
 * Caso 1: 100 imágenes procesadas
 Se procesaron 100 imágenes BMP con 6 transformaciones cada una, generando 600 archivos de salida.
 * Tiempo de ejecución total: 642 s
@@ -17,9 +18,9 @@ Se procesaron 600 imágenes BMP con 6 transformaciones cada una, generando 600 a
 * Bytes escritos: 228 933 473 760 bytes 
 * Bytes por segundo: 67446730Bps (≈ 64.32 MB/s).
 
-Esta proyección indica que el sistema es capaz de procesar más de 3 TB de datos en menos de 70 minutos bajo condiciones controladas, lo cual lo convierte en una solución viable para procesamiento masivo de imágenes en entornos educativos o de investigación sin necesidad de infraestructura en la nube.
+Esta proyección indica que el sistema es capaz de procesar más de 3 TB de datos en menos de 70 minutos bajo condiciones controladas, lo cual lo convierte en una solución viable para procesamiento masivo de imágenes en entornos sin necesidad de infraestructura en la nube.
 
-### Definición de errores en la medición y calibración
+### Definición de errores en la medición y calibración (corregi)
 
 * Tiempo de procesamiento: Se midió utilizando MPI_Wtime() exclusivamente en el nodo maestro, garantizando consistencia con MPI_Barrier() en todos los nodos antes y después del procesamiento.
 
