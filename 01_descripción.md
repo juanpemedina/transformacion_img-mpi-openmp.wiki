@@ -17,6 +17,7 @@ Este proyecto busca validar que una solución local bien diseñada puede ser efi
 * Linux en 3 nodos conectados por red local.
 * VirtualBox: Utilizado para desplegar las máquinas virtuales que actúan como nodos esclavos (PC2 y PC3), en computadoras sin sistema operativo Linux.
 
+# Elementos garantizan los resultados que se esperan obtener
 # Alcance del Proyecto
 * Procesamiento distribuido de 600 imágenes BMP con 6 transformaciones
   * Escala de grises
